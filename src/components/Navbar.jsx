@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Menu, X, MessageSquare } from 'lucide-react';
 
-export default function Navbar() {
+export default function Navbar({ currentPath, onNavigate }) {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -27,15 +27,46 @@ export default function Navbar() {
     { name: 'Contato', href: '#contato' },
   ];
 
-  const whatsappNumber = '5579998832814';
+  const whatsappNumber = '5579998476431';
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=Olá! Gostaria de fazer um orçamento de site profissional com a Nexus Sites BR.`;
+
+  const handleNavLinkClick = (e, href) => {
+    if (onNavigate) {
+      if (currentPath !== '/') {
+        e.preventDefault();
+        onNavigate('/');
+        // Wait for page to render and scroll smoothly
+        setTimeout(() => {
+          const element = document.querySelector(href);
+          if (element) {
+            element.scrollIntoView({ behavior: 'smooth' });
+          }
+        }, 120);
+      } else {
+        // If already on homepage, let's smooth scroll it manually to be safe and responsive
+        e.preventDefault();
+        const element = document.querySelector(href);
+        if (element) {
+          element.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    }
+  };
+
+  const handleLogoClick = (e) => {
+    if (onNavigate) {
+      e.preventDefault();
+      onNavigate('/');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
 
   return (
     <nav className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled ? 'glass-nav py-4 shadow-lg shadow-black/30' : 'bg-transparent py-6'}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <a href="#" className="flex items-center group">
+          <a href="/" onClick={handleLogoClick} className="flex items-center group">
             <img
               src="/assets/nexus_logo.jpg"
               alt="Nexus Sites BR"
@@ -52,7 +83,8 @@ export default function Navbar() {
               {navLinks.map((link) => (
                 <a
                   key={link.name}
-                  href={link.href}
+                  href={currentPath === '/' ? link.href : '/' + link.href}
+                  onClick={(e) => handleNavLinkClick(e, link.href)}
                   className="font-medium text-sm text-gray-300 hover:text-white hover:shadow-brand-blue/10 transition-colors duration-200"
                 >
                   {link.name}
@@ -90,8 +122,11 @@ export default function Navbar() {
             {navLinks.map((link) => (
               <a
                 key={link.name}
-                href={link.href}
-                onClick={() => setIsOpen(false)}
+                href={currentPath === '/' ? link.href : '/' + link.href}
+                onClick={(e) => {
+                  setIsOpen(false);
+                  handleNavLinkClick(e, link.href);
+                }}
                 className="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-brand-blue/10 transition-colors"
               >
                 {link.name}

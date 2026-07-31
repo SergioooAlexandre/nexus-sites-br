@@ -39,7 +39,7 @@ export default function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    const whatsappNumber = '5579998832814';
+    const whatsappNumber = '5579998476431';
     const text = `Olá Nexus Sites BR!
 Meus dados de contato:
 - Nome: ${formData.name}
@@ -95,7 +95,7 @@ Meus dados de contato:
               <div className="space-y-6">
                 {/* WhatsApp */}
                 <a
-                  href="https://wa.me/5579998832814"
+                  href="https://wa.me/5579998476431"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center space-x-4 p-4 rounded-2xl bg-white/5 border border-white/5 hover:border-brand-blue/30 hover:bg-brand-blue/5 transition-all duration-300 group"
@@ -106,7 +106,7 @@ Meus dados de contato:
                   <div>
                     <span className="block text-xs text-gray-500 uppercase font-semibold">WhatsApp</span>
                     <span className="text-white font-bold text-base group-hover:text-brand-blue transition-colors">
-                      (79) 99883-2814
+                      (79) 99847-6431
                     </span>
                   </div>
                 </a>
@@ -215,7 +215,7 @@ Meus dados de contato:
                       required
                       value={formData.phone}
                       onChange={handleChange}
-                      placeholder="(79) 99883-2814"
+                      placeholder="(79) 99847-6431"
                       className="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-600 focus:outline-none focus:border-brand-blue transition-all"
                     />
                   </div>

@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { ArrowRight, ArrowDown } from 'lucide-react';
 
 export default function Hero() {
-  const whatsappNumber = '5579998832814';
+  const whatsappNumber = '5579998476431';
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=Olá! Gostaria de solicitar um orçamento de site com a Nexus Sites BR.`;
 
   return (

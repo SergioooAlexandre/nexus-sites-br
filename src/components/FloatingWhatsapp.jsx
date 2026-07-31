@@ -13,7 +13,7 @@ export default function FloatingWhatsapp() {
     return () => clearTimeout(timer);
   }, []);
 
-  const whatsappNumber = '5579998832814';
+  const whatsappNumber = '5579998476431';
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=Olá! Gostaria de tirar algumas dúvidas sobre a criação de sites com a Nexus.`;
 
   return (
