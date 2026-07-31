@@ -51,7 +51,7 @@ export default function Services() {
   };
 
   return (
-    <section id="servicos" className="relative py-24 bg-black tech-grid">
+    <section id="servicos" className="relative py-24 bg-black tech-grid overflow-hidden">
       {/* Background radial glow */}
       <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-glow-radial-secondary pointer-events-none" />
 

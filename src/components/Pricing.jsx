@@ -125,7 +125,7 @@ export default function Pricing() {
   ];
 
   return (
-    <section id="planos" className="relative py-24 bg-black tech-grid">
+    <section id="planos" className="relative py-24 bg-black tech-grid overflow-hidden">
       {/* Background glow behind pricing cards */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-glow-radial pointer-events-none" />
 

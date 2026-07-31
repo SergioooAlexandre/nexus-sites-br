@@ -20,7 +20,7 @@ export default function Testimonials() {
   ];
 
   return (
-    <section id="depoimentos" className="relative py-24 bg-black tech-grid">
+    <section id="depoimentos" className="relative py-24 bg-black tech-grid overflow-hidden">
       {/* Background glow */}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[500px] h-[300px] bg-glow-radial-secondary pointer-events-none" />
 

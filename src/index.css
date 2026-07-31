@@ -21,13 +21,20 @@ html {
   color-scheme: dark;
 }
 
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
 body {
   margin: 0;
   padding: 0;
   font-family: var(--font-sans);
   background-color: var(--color-dark-bg);
   color: #ffffff;
-  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
