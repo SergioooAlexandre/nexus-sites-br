@@ -26,8 +26,8 @@ export default function Portfolio() {
       subtitle: 'ADVOCACIA',
       description: 'Site institucional para advocacia com foco em credibilidade, atendimento em todo o estado de Sergipe e contato rápido pelo WhatsApp.',
       image: '/assets/dr_sergio_elias_v2.png',
-      url: 'https://drsergioelias.vercel.app/',
-      domain: 'drsergioelias.vercel.app',
+      url: 'https://dr-sergio-elias-advocacia.vercel.app/',
+      domain: 'dr-sergio-elias-advocacia.vercel.app',
       tags: ['Site institucional', 'Responsivo', 'WhatsApp', 'Google Maps', 'SEO', 'AEO', 'GEO', 'Credibilidade'],
     },
     {
